@@ -1,0 +1,10 @@
+import 'package:flutter/material.dart';
+Color primaryColor = const Color(0xFF6200EE);
+Color secondaryColor = const Color(0xFF4CAF50);
+Color accentColor = const Color(0xFFFFC107);
+Color backgroundColor = const Color(0xFFF5F5F5);
+Color textColor = const Color(0xFF212121);
+Color errorColor = const Color(0xFFF44336);
+Color successColor = const Color(0xFF4CAF50);
+Color warningColor = const Color(0xFFFF9800);
+Color infoColor = const Color(0xFF2196F3);
